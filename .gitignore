@@ -1,0 +1,45 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+
+# Environment variables
+.env
+.env.*
+
+# Datasets
+data/
+
+# Model checkpoints
+checkpoints/
+*.pt
+*.pth
+*.safetensors
+*.ckpt
+*.onnx
+
+# Training outputs
+runs/
+logs/
+wandb/
+outputs/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
